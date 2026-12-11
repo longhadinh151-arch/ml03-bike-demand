@@ -19,3 +19,7 @@ và giải nén SeoulBikeData.csv vào thư mục data/.
 
 ## Cấu trúc
 data/ (không commit CSV), notebooks/, src/, models/, app/, reports/
+
+## Thành viên
+- Hà Đình Long - 2451067106
+- Trần Quang Sang - 2451067117
