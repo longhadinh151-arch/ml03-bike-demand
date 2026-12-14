@@ -17,6 +17,12 @@ Nguồn: Seoul Bike Sharing Demand, UCI ID 560, CC BY 4.0, DOI 10.24432/C5F62R.
 Nếu script lỗi, tải file zip tại https://archive.ics.uci.edu/dataset/560/seoul+bike+sharing+demand
 và giải nén SeoulBikeData.csv vào thư mục data/.
 
+## Mốc 2: EDA
+
+    jupyter notebook notebooks/01_eda.ipynb
+
+Hàm đọc dữ liệu, đặc trưng và chia tập ở `src/preprocessing.py`, chỉ số ở `src/evaluate.py`.
+
 ## Cấu trúc
 data/ (không commit CSV), notebooks/, src/, models/, app/, reports/
 
